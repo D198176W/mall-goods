@@ -1,0 +1,27 @@
+<!--<?xml version="1.0" encoding="UTF-8"?>-->
+<!--<!DOCTYPE mapper-->
+<!--        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"-->
+<!--        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">-->
+<!--<mapper namespace="com.cx.mall.dao.UserLoginLogMapper">-->
+<!--    <insert id="insert" parameterType="com.cx.mall.domain.UserLoginLog">-->
+<!--        INSERT INTO user_login_log (user_id, create_time, ip)-->
+<!--        VALUES (#{userId}, #{createTime}, #{ip})-->
+<!--    </insert>-->
+<!--    <update id="update" parameterType="com.cx.mall.domain.UserLoginLog">-->
+<!--        UPDATE user_login_log-->
+<!--        SET user_id = #{userId}, create_time = #{createTime}, ip = #{ip}-->
+<!--        WHERE id = #{id}-->
+<!--    </update>-->
+<!--    <delete id="deleteById" parameterType="java.lang.Long">-->
+<!--        DELETE FROM user_login_log WHERE id = #{id}-->
+<!--    </delete>-->
+<!--    <select id="selectById" parameterType="java.lang.Long" resultType="com.cx.mall.domain.UserLoginLog">-->
+<!--        SELECT * FROM user_login_log WHERE id = #{id}-->
+<!--    </select>-->
+<!--    <select id="selectList" resultType="com.cx.mall.domain.UserLoginLog">-->
+<!--        SELECT * FROM user_login_log-->
+<!--    </select>-->
+<!--    <select id="selectByUserId" parameterType="java.lang.Long" resultType="com.cx.mall.domain.UserLoginLog">-->
+<!--        SELECT * FROM user_login_log WHERE user_id = #{userId}-->
+<!--    </select>-->
+<!--</mapper>-->

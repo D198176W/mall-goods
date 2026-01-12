@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd" >
+<mapper namespace="com.cx.mall.user.mapper.IUserInfoMapper">
+    <select id="selectById" resultType="com.cx.mall.user.entity.UserInfo">
+        SELECT * FROM user_info WHERE id = #{id}
+    </select>
+
+    <select id="selectAll" resultType="com.cx.mall.user.entity.UserInfo">
+        SELECT * FROM user_info
+    </select>
+
+    <insert id="insert">
+        INSERT INTO user_info (username, password, email, nick_name, note, create_time, status)
+        VALUES (#{username}, #{password}, #{email}, #{nickName}, #{note}, #{createTime}, #{status})
+    </insert>
+
+    <update id="updateById">
+        UPDATE user_info
+        SET username = #{username}, password = #{password}, email = #{email},
+            nick_name = #{nickName}, note = #{note}, create_time = #{createTime}, status = #{status}
+        WHERE id = #{id}
+    </update>
+
+    <delete id="deleteById">
+        DELETE FROM user_info WHERE id = #{id}
+    </delete>
+</mapper>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/demo/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/jdbcutil/springboot-helloworld/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/jdbcutil/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/jdbcutil/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mall-cart/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mall-code-generator/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mall-code-generator/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mall-commom/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mall-commom/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mall-goods/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mall-goods/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mall-rpcapi/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mall-rpcapi/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mall-user/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mall-user/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/shop-goods/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/shop-goods/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/resources" charset="UTF-8" />
+  </component>
+</project>

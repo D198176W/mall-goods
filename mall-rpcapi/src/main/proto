@@ -1,0 +1,29 @@
+syntax = "proto3"; // 协议版本
+// 选项配置
+option java_multiple_files = true;
+//生成位置
+option java_package = "com.cx.mall.proto";
+option java_outer_classname = "RpcSimpleProto";
+// 服务接口
+service RpcSimple {
+ // 存储递减方法
+ rpc dcount (RequestParam) returns (ResponseResult);
+ // 删除购物车方法
+ rpc deleteCart (RequestParam) returns (ResponseResult);
+}
+// 封装数据（类）
+message Cart{
+ string id = 1;
+ int64 skuId = 2;
+ int32 num = 3;
+}
+// 封装请求参数（类）
+message RequestParam {
+ // 定义 List
+ repeated Cart carts = 1;
+}
+// 封装数据:返回结果
+message ResponseResult {
+ int32 code = 2000;
+ string message = 1;
+}
